@@ -146,8 +146,8 @@ leadhunter/
 
 ## Built by
 
-[Your Name] — AI GTM Engineer building automated revenue systems.
+Jude Akede — AI GTM Engineer building automated revenue systems.
 
 ## License
 
-MIT
+
